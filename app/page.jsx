@@ -5,7 +5,7 @@ export const metadata = {
     absolute: "Nebraska Unicameral Watchdog — Ads vs the Unicameral Record",
   },
   description:
-    "Nov. 3, 2026: what the ads say vs what the Unicameral passed. Property-tax credits, the 2025 session recap, and the 110th Legislature in January 2027 — in plain English.",
+    "The 110th Legislature convenes January 6, 2027. Opening day, how a bill gets a number, the 2026 interim studies, and the property-tax record, in plain English.",
 };
 
 export default function Home() {

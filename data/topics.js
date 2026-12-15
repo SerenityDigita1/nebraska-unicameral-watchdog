@@ -3,6 +3,8 @@ import { HOME_CARD as MONEY_GOES_CARD } from "./where-the-money-goes";
 import { HOME_CARD as SAME_RULES_CARD } from "./same-rules";
 import { HOME_CARD as RICKETTS_IRAN_CARD } from "./ricketts-iran";
 import { HOME_CARD as BALLOT_2026_CARD } from "./ballot-measures-2026";
+import { HOME_CARD as BILL_NUMBER_CARD } from "./how-a-nebraska-bill-gets-a-number";
+import { HOME_CARD as INTERIM_2026_CARD } from "./interim-studies-2026";
 
 /**
  * Homepage archive and the Key Issues menu.
@@ -50,6 +52,8 @@ export const TOPIC_GROUPS = [
     id: "officials",
     label: "Legislature & officials",
     links: [
+      { href: "/110th-legislature-2027", label: "110th Legislature, January 2027" },
+      { href: "/how-a-nebraska-bill-gets-a-number", label: "How a bill gets a number" },
       { href: "/ballot-measures-2026", label: "2026 ballot measures" },
       { href: "/ricketts-iran", label: "Ricketts on Iran" },
       { href: "/dan-osborn-immigration-ad", label: "Immigration ad (Osborn)" },
@@ -61,6 +65,24 @@ export const TOPIC_GROUPS = [
 ];
 
 export const LATEST_EXPLAINERS = [
+  {
+    href: BILL_NUMBER_CARD.href,
+    kicker: "Before January · Bill introduction",
+    title: BILL_NUMBER_CARD.title,
+    blurb: BILL_NUMBER_CARD.blurb,
+  },
+  {
+    href: INTERIM_2026_CARD.href,
+    kicker: "Before January · Interim studies",
+    title: INTERIM_2026_CARD.title,
+    blurb: INTERIM_2026_CARD.blurb,
+  },
+  {
+    href: "/property-tax-coupon",
+    kicker: "Unicameral · Ads vs record",
+    title: "The coupon is not a cut",
+    blurb: "The ad says property taxes were cut. The Legislature passed a credit. The 2025 levy went up.",
+  },
   {
     href: BALLOT_2026_CARD.href,
     kicker: "Results · Ballot measures",

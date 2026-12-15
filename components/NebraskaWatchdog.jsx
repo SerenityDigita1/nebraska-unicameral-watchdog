@@ -345,7 +345,7 @@ function NewsletterBlock() {
           <p className="text-xs font-bold tracking-widest text-[#c8102e] uppercase mb-2">Stay informed</p>
           <h2 className="text-white font-bold text-lg mb-1">Get the Watchdog newsletter</h2>
           <p className="text-white/50 text-sm leading-relaxed">
-            After the Nov. 3 election and when the 110th session opens in Jan. 2027: what’s happening in Lincoln, in plain English.
+            When the 110th Legislature opens on January 6, 2027: what is happening in Lincoln, in plain English.
           </p>
         </div>
         <NewsletterForm />
@@ -446,7 +446,7 @@ export default function NebraskaWatchdog({ defaultTab = "home" }) {
                 Election: Nov. 3 (results unofficial)
               </span>
               <span className="text-xs text-white/80 border border-white/15 rounded-lg px-3 py-1.5">
-                Legislature: back Jan. 2027 (110th)
+                Legislature: Jan. 6, 2027, 10 a.m. (110th)
               </span>
             </div>
             <div className="flex flex-wrap gap-2 mt-5">
@@ -470,31 +470,30 @@ export default function NebraskaWatchdog({ defaultTab = "home" }) {
           <section id="latest" className="mb-12 scroll-mt-20">
             <SectionHeading title="Latest explainers" sub="Newest first. One lead story, then the same card for the rest." />
             <Link
-              href="/property-tax-coupon"
+              href="/110th-legislature-2027"
               className="grid md:grid-cols-[1.35fr_1fr] bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden mb-3 hover:shadow-md transition-shadow"
             >
               <div className="p-5">
                 <p className="text-[10px] font-bold tracking-widest text-[#c8102e] uppercase mb-2">
-                  Unicameral · Ads vs record
+                  Before the session · 110th Legislature
                 </p>
                 <h3 className="text-lg font-bold text-gray-900 mb-2 leading-snug">
-                  The coupon isn’t a cut: if you just saw the tax ad
+                  The 110th Legislature opens January 6
                 </h3>
                 <p className="text-sm text-gray-500 leading-relaxed mb-3">
-                  He says he cut property taxes. The Legislature passed a coupon. The levy went back up.
-                  Who already pays more, what LB 34 actually printed on the statement, and how he’d pay for the 2027 ask — in plain English.
+                  Opening day is 10 a.m. The tentative calendar runs 90 legislative days. The December 4 fiscal sheet shows the reserve gap. No 2027 bill has a number yet.
                 </p>
-                <span className="text-xs font-bold text-[#c8102e]">Read the explainer →</span>
+                <span className="text-xs font-bold text-[#c8102e]">Read the preview →</span>
               </div>
-              <div className="bg-[#0a0e1a] p-5">
-                <p className="text-[10px] font-bold tracking-widest text-[#c8102e] uppercase mb-4">By the numbers · DOR</p>
-                <p className="text-3xl font-bold tracking-tight">$285 million</p>
+              <div className="bg-[#0a0e1a] p-5 text-white">
+                <p className="text-[10px] font-bold tracking-widest text-[#c8102e] uppercase mb-4">On the record · Dec. 14, 2026</p>
+                <p className="text-3xl font-bold tracking-tight">Jan. 6</p>
                 <p className="text-xs text-white/60 mt-1 leading-relaxed">
-                  Up about $285 million to $5,587,369,523. 2025 statewide levy.
+                  110th Legislature, First Session, 10 a.m. Constitution sets the Wednesday.
                 </p>
-                <p className="text-3xl font-bold tracking-tight mt-5">~30%</p>
+                <p className="text-3xl font-bold tracking-tight mt-5">$474.7 million</p>
                 <p className="text-xs text-white/60 mt-1 leading-relaxed">
-                  LB 34 credit on the school (non-bond) line. The state reimburses. Locals still levy.
+                  Below the 3% minimum reserve by June 30, 2027, on the Dec. 4 fiscal status sheet. The same sheet's gap by June 30, 2029, is $1,998,896,923.
                 </p>
               </div>
             </Link>
@@ -608,7 +607,10 @@ export default function NebraskaWatchdog({ defaultTab = "home" }) {
           <div className="bg-white/5 border border-white/10 rounded-xl px-4 py-3 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
             <span className="text-[10px] font-bold tracking-widest text-amber-400 uppercase shrink-0">Session Status</span>
             <p className="text-sm text-white/80">
-              The 2026 short session (60 days, Jan–Apr) has ended. <span className="text-white font-medium">Next session: January 2027</span> for the 110th Legislature's long session.
+              The 2026 short session has ended. The 110th Legislature convenes at 10 a.m. on Wednesday, January 6, 2027.{" "}
+              <Link href="/110th-legislature-2027" className="text-white font-medium underline">
+                What opening week is
+              </Link>
             </p>
           </div>
         </div>

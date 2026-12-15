@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Key Issues — Nebraska Legislature 2025-2026",
+  title: "Key Issues in the Nebraska Legislature",
   description:
     "Property taxes, living wage, AI data centers, and corporate influence in Nebraska's unicameral. The issues that most affect Sarpy County families, sourced and explained.",
 };
